@@ -1,3 +1,3 @@
 Welcome to the quizzes wiki!
 
-Solutions will be posted here once somebody got any answers right.
+Solutions will be posted in https://github.com/IamnotTanzania/Stories/wiki/Quiz-Key, i accidentally posted them there so uh...
